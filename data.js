@@ -23,33 +23,39 @@ window.SITE = {
       en: "Cross-platform chat app with end-to-end encrypted DMs (RSA + AES): Laravel Reverb API, Electron desktop client and Expo / React Native mobile app.",
       fr: "Messagerie multiplateforme avec messages privés chiffrés de bout en bout (RSA + AES) : API Laravel Reverb, client Electron et app mobile Expo / React Native."
     },
+    "My-car": {
+      title: { en: "My car — 2013 Subaru Impreza anatomy", fr: "My car — anatomie d’une Subaru Impreza 2013" },
+      featured: 3,
+      en: "Interactive isometric anatomy of my car: 93 parts named in French and English. Click a part or a whole system to isolate it and read its role, specs, Mitchell 1 fluid capacities, Transport Canada recalls and dated store prices. Plain JS + SVG, geometry checked by an automated audit.",
+      fr: "Anatomie isométrique interactive de ma voiture : 93 pièces nommées en français et en anglais. Un clic sur une pièce ou un système complet l’isole et affiche son rôle, ses caractéristiques, les capacités Mitchell 1, les rappels de Transport Canada et les prix datés en magasin. JS + SVG, géométrie vérifiée par un audit automatique."
+    },
     "ProjetClassementLNH-Android": {
       title: { en: "NHL Standings — Android", fr: "Classement LNH — Android" },
-      featured: 3,
+      featured: 4,
       en: "NHL standings app in Kotlin + Jetpack Compose (MVVM): offline Room cache, WorkManager sync, JSON export service, token auth and Firebase push notifications.",
       fr: "Classement de la LNH en Kotlin + Jetpack Compose (MVVM) : cache Room hors ligne, synchronisation WorkManager, export JSON, authentification par jeton et notifications push Firebase."
     },
     "jeu-de-dames": {
       title: { en: "Checkers — Android", fr: "Jeu de dames — Android" },
-      featured: 4,
+      featured: 5,
       en: "International draughts (10×10) Android app in Java with a reusable game engine: Manoury notation, captures, kings, undo, and JUnit / Espresso tests.",
       fr: "Jeu de dames internationales (10×10) sur Android en Java avec un moteur réutilisable : notation Manoury, prises, dames, annulation, tests JUnit / Espresso."
     },
     "donjon-console": {
       title: "Donjon",
-      featured: 5,
+      featured: 6,
       en: "Console roguelike in C# / .NET 6: random dungeon, treasures, traps, a monster chasing you every turn, and JSON save/resume.",
       fr: "Roguelike en console en C# / .NET 6 : donjon aléatoire, trésors, pièges, monstre qui vous poursuit et sauvegarde JSON."
     },
     "tirelire-banque-csharp": {
       title: { en: "Piggy Bank → Bank Account", fr: "Tirelire → Compte bancaire" },
-      featured: 6,
+      featured: 7,
       en: "Object-oriented C# in 9 steps, from a static piggy bank to a bank account (inheritance, exceptions), menu-driven console app, JSON persistence, 100 MSTest tests.",
       fr: "POO en C# en 9 étapes, d'une tirelire statique à un compte bancaire (héritage, exceptions), console à menus, persistance JSON, 100 tests MSTest."
     },
     "discord-voice-bot": {
       title: "Discord Voice Bot",
-      featured: 7,
+      featured: 8,
       en: "Python Discord bot that DMs you when someone joins a voice channel on your server.",
       fr: "Bot Discord en Python qui vous avertit en message privé quand quelqu'un rejoint un salon vocal."
     }
