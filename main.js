@@ -162,8 +162,14 @@
         if (cached) {
           try { state.repos = JSON.parse(cached).repos; renderProjects(); return; } catch (e) { /* fall through */ }
         }
-        state.error = true;
-        renderProjects();
+        // GitHub injoignable ou limite atteinte : instantané repos.json, régénéré chaque jour par le workflow.
+        fetch("repos.json")
+          .then(function (res) {
+            if (!res.ok) throw new Error("repos.json " + res.status);
+            return res.json();
+          })
+          .then(function (data) { state.repos = data; renderProjects(); })
+          .catch(function () { state.error = true; renderProjects(); });
       });
   }
 

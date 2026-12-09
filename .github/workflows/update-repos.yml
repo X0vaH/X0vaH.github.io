@@ -1,0 +1,41 @@
+name: Mettre à jour les dépôts
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # chaque jour, 09 h 17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-repos
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Régénérer repos.json
+        id: gen
+        run: node scripts/update-repos.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Committer seulement s'il y a un changement
+        run: |
+          if git diff --quiet -- repos.json; then
+            echo "Aucun changement."
+            exit 0
+          fi
+          git config user.name "X0vaH"
+          git config user.email "79167529+X0vaH@users.noreply.github.com"
+          git add repos.json
+          git commit -m "chore: mise à jour automatique des dépôts (${{ steps.gen.outputs.summary }})"
+          git push

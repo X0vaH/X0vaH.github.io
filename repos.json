@@ -1,0 +1,150 @@
+[
+  {
+    "name": "Comment-c-est-fait",
+    "description": "Comment c'est fait? Comprendre comment les objets marchent, pièce par pièce : véhicules, corps humain, ordinateurs (français / anglais).",
+    "url": "https://github.com/X0vaH/Comment-c-est-fait",
+    "homepage": "https://x0vah.github.io/Comment-c-est-fait/",
+    "language": "JavaScript",
+    "topics": [],
+    "stars": 0,
+    "pushed": "2026-12-09T19:11:19Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "discord-voice-bot",
+    "description": "Bot Discord en Python qui notifie en DM quand quelqu'un rejoint un salon vocal",
+    "url": "https://github.com/X0vaH/discord-voice-bot",
+    "homepage": null,
+    "language": "Python",
+    "topics": [
+      "discord-bot",
+      "discord-py",
+      "python"
+    ],
+    "stars": 0,
+    "pushed": "2026-11-17T20:15:13Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "donjon-console",
+    "description": "Jeu d'exploration roguelike en console (C# / .NET 6) : donjon aléatoire, trésors, pièges, monstre poursuivant et sauvegarde JSON",
+    "url": "https://github.com/X0vaH/donjon-console",
+    "homepage": null,
+    "language": "C#",
+    "topics": [
+      "console-game",
+      "csharp",
+      "dotnet",
+      "game",
+      "roguelike"
+    ],
+    "stars": 0,
+    "pushed": "2026-11-17T20:24:50Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "harmony",
+    "description": "Messagerie multiplateforme chiffrée (E2E) — Laravel Reverb API, client Electron et app Expo/React Native",
+    "url": "https://github.com/X0vaH/harmony",
+    "homepage": null,
+    "language": "JavaScript",
+    "topics": [
+      "electron",
+      "encryption",
+      "expo",
+      "laravel",
+      "portfolio",
+      "react-native",
+      "websockets"
+    ],
+    "stars": 0,
+    "pushed": "2026-11-17T20:15:08Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "jeu-de-dames",
+    "description": "Jeu de dames internationales 10x10 — app Android en Java + moteur console, notation Manoury, tests JUnit/Espresso",
+    "url": "https://github.com/X0vaH/jeu-de-dames",
+    "homepage": null,
+    "language": "Java",
+    "topics": [
+      "android",
+      "checkers",
+      "draughts",
+      "java",
+      "junit",
+      "oop",
+      "portfolio"
+    ],
+    "stars": 0,
+    "pushed": "2026-11-17T20:15:21Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "ProjetClassementLNH-Android",
+    "description": "Classement de la LNH sur Android — Kotlin, Jetpack Compose, MVVM, Room hors ligne, sync WorkManager, export JSON, auth par jeton et notifications push Firebase",
+    "url": "https://github.com/X0vaH/ProjetClassementLNH-Android",
+    "homepage": null,
+    "language": "Kotlin",
+    "topics": [
+      "android",
+      "firebase-cloud-messaging",
+      "jetpack-compose",
+      "kotlin",
+      "mvvm",
+      "nhl",
+      "portfolio",
+      "retrofit",
+      "room",
+      "workmanager"
+    ],
+    "stars": 0,
+    "pushed": "2026-11-17T20:15:53Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "sheet-happens",
+    "description": "Créateur de personnages D&D 5e — React + Laravel + Docker (projet d'équipe)",
+    "url": "https://github.com/X0vaH/sheet-happens",
+    "homepage": null,
+    "language": "PHP",
+    "topics": [
+      "dnd",
+      "docker",
+      "laravel",
+      "mysql",
+      "nginx",
+      "portfolio",
+      "react"
+    ],
+    "stars": 0,
+    "pushed": "2026-11-17T20:15:01Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "tirelire-banque-csharp",
+    "description": "POO en C# / .NET : d'une tirelire à un compte bancaire en 9 étapes (classes, héritage, exceptions), console à menus, persistance JSON, 100 tests MSTest",
+    "url": "https://github.com/X0vaH/tirelire-banque-csharp",
+    "homepage": null,
+    "language": "C#",
+    "topics": [
+      "console-app",
+      "csharp",
+      "dotnet",
+      "mstest",
+      "oop",
+      "unit-testing"
+    ],
+    "stars": 0,
+    "pushed": "2026-11-17T20:24:55Z",
+    "fork": false,
+    "archived": false
+  }
+]

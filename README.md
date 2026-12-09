@@ -12,6 +12,8 @@ My personal portfolio: a small static site (plain HTML, CSS and JavaScript, no b
 - Terminal-style design (JetBrains Mono, prompt-style section titles), responsive down to phone width, keyboard accessible, respects reduced motion.
 - **Internship banner** (March 31 → May 25, 2027) and a **CV (PDF)** button — `assets/CV_Alex_Heroux.pdf`, a public version of my CV without street address or phone number.
 
+- **Daily snapshot**: the workflow `.github/workflows/update-repos.yml` (every day + manual run) runs `scripts/update-repos.mjs`, which rewrites `repos.json` from the GitHub API (forks, archived, private and `hiddenRepos` excluded) and commits only when something changed. The site uses it when the live API is unreachable. New public repos therefore appear on their own; add an entry in `data.js` for a nicer title and EN/FR description.
+
 ## Structure
 
 ```
