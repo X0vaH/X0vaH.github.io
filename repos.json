@@ -86,6 +86,18 @@
     "archived": false
   },
   {
+    "name": "preparation-examen-mobile-2",
+    "description": null,
+    "url": "https://github.com/X0vaH/preparation-examen-mobile-2",
+    "homepage": null,
+    "language": "Kotlin",
+    "topics": [],
+    "stars": 0,
+    "pushed": "2026-12-11T03:31:49Z",
+    "fork": false,
+    "archived": false
+  },
+  {
     "name": "ProjetClassementLNH-Android",
     "description": "Classement de la LNH sur Android — Kotlin, Jetpack Compose, MVVM, Room hors ligne, sync WorkManager, export JSON, auth par jeton et notifications push Firebase",
     "url": "https://github.com/X0vaH/ProjetClassementLNH-Android",
