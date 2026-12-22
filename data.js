@@ -23,11 +23,11 @@ window.SITE = {
       en: "Cross-platform chat app with end-to-end encrypted DMs (RSA + AES): Laravel Reverb API, Electron desktop client and Expo / React Native mobile app.",
       fr: "Messagerie multiplateforme avec messages privés chiffrés de bout en bout (RSA + AES) : API Laravel Reverb, client Electron et app mobile Expo / React Native."
     },
-    "My-car": {
-      title: { en: "My car — 2013 Subaru Impreza anatomy", fr: "My car — anatomie d’une Subaru Impreza 2013" },
+    "Comment-c-est-fait": {
+      title: { en: "How is it made? — a desktop in the browser", fr: "Comment c'est fait? — un bureau dans le navigateur" },
       featured: 3,
-      en: "Interactive isometric anatomy of my car: 93 parts named in French and English. Click a part or a whole system to isolate it and read its role, specs, Mitchell 1 fluid capacities, Transport Canada recalls and dated store prices. Plain JS + SVG, geometry checked by an automated audit.",
-      fr: "Anatomie isométrique interactive de ma voiture : 93 pièces nommées en français et en anglais. Un clic sur une pièce ou un système complet l’isole et affiche son rôle, ses caractéristiques, les capacités Mitchell 1, les rappels de Transport Canada et les prix datés en magasin. JS + SVG, géométrie vérifiée par un audit automatique."
+      en: "A retro desktop with draggable windows and a taskbar, in plain JS + SVG with no framework. Inside: interactive anatomies you explore part by part (my 2013 Subaru Impreza, a gaming PC, the human muscles), chess against Stockfish, checkers and a dungeon in a terminal. Checked by automated tests on every push.",
+      fr: "Un bureau rétro avec fenêtres et barre des tâches, en JS + SVG sans framework. On y trouve des anatomies interactives à explorer pièce par pièce (ma Subaru Impreza 2013, une tour de jeu, les muscles du corps), des échecs contre Stockfish, des dames et un donjon dans un terminal. Vérifié par des tests automatiques à chaque envoi."
     },
     "ProjetClassementLNH-Android": {
       title: { en: "NHL Standings — Android", fr: "Classement LNH — Android" },
@@ -58,6 +58,12 @@ window.SITE = {
       featured: 8,
       en: "Python Discord bot that DMs you when someone joins a voice channel on your server.",
       fr: "Bot Discord en Python qui vous avertit en message privé quand quelqu'un rejoint un salon vocal."
+    },
+    "vulnscan": {
+      title: { en: "vulnscan — network scanner", fr: "vulnscan — analyseur réseau" },
+      featured: 9,
+      en: "Python network vulnerability scanner: finds machines, open TCP ports and services, flags risky configurations, looks up known CVEs (NVD) on request and writes an HTML report. Local networks only by default.",
+      fr: "Analyseur de vulnérabilités réseau en Python : repère les machines, les ports TCP ouverts et les services, signale les configurations à risque, cherche les CVE connues (NVD) sur demande et produit un rapport HTML. Réseaux locaux seulement par défaut."
     }
   },
 
