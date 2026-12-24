@@ -1,17 +1,5 @@
 [
   {
-    "name": "Comment-c-est-fait",
-    "description": "Comment c'est fait? Comprendre comment les objets marchent, pièce par pièce : véhicules, corps humain, ordinateurs (français / anglais).",
-    "url": "https://github.com/X0vaH/Comment-c-est-fait",
-    "homepage": "https://x0vah.github.io/Comment-c-est-fait/",
-    "language": "JavaScript",
-    "topics": [],
-    "stars": 0,
-    "pushed": "2026-12-23T08:57:05Z",
-    "fork": false,
-    "archived": false
-  },
-  {
     "name": "discord-voice-bot",
     "description": "Bot Discord en Python qui notifie en DM quand quelqu'un rejoint un salon vocal",
     "url": "https://github.com/X0vaH/discord-voice-bot",
@@ -82,6 +70,18 @@
     ],
     "stars": 0,
     "pushed": "2026-11-17T20:15:21Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "le-bureau",
+    "description": "Le site d'Alex Héroux en forme de bureau d'ordinateur : projets, CV, jeux et objets démontés pièce par pièce.",
+    "url": "https://github.com/X0vaH/le-bureau",
+    "homepage": "https://x0vah.github.io/le-bureau/",
+    "language": "JavaScript",
+    "topics": [],
+    "stars": 0,
+    "pushed": "2026-12-24T12:30:39Z",
     "fork": false,
     "archived": false
   },
